@@ -230,3 +230,15 @@ round(res, 4)
 
 <img width="462" alt="Screen Shot 2023-05-29 at 9 28 38 PM" src="https://github.com/gqi/DAESC/assets/15619991/9126be1e-759c-4469-aae8-f9f43ea61031">
 
+Volcano plot
+
+```{r}
+library(ggplot2)
+ggplot(data.frame(res), aes(x=beta_mix, y=-log10(pval_mix))) +
+    geom_point() +
+    geom_vline(xintercept=0, color="red", linetype="dotted") +
+    labs(x="beta", y="-log10(P)") +
+    theme_classic()
+```
+
+<img width="701" alt="Screen Shot 2023-05-29 at 9 32 31 PM" src="https://github.com/gqi/DAESC/assets/15619991/21e4d024-c8ed-41b2-b532-f7271635dcf9">
