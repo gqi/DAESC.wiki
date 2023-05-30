@@ -4,7 +4,7 @@ We provide a step-by-step tutorial from raw data to statistical analysis using D
 
 ### Step 0. Bioinformatics pipeline
 
-For the bioinformatics pipeline for read alignment, variant calling, ASEReadCounter, etc, see the [scripts](https://github.com/gqi/DAESC/tree/main/data/T2D_analysis) for analysis of the type 2 diabetes dataset.
+For the bioinformatics pipeline for read alignment, variant calling, ASEReadCounter, etc, see the [scripts](https://github.com/gqi/DAESC/tree/main/bioinformatics_pipeline) for analysis of the type 2 diabetes dataset.
 
 ### Step 1. Extract basic information
 
