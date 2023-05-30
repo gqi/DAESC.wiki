@@ -1,4 +1,4 @@
-# DAESC: step by step tutorial
+# DAESC: Tutorial of Analysis Pipeline
 
 DAESC is an R package for differential allele-specific expression (ASE) analysis using multiple single-cell RNA-seq samples. It can perform differential ASE analysis with respect to any conditions represented by the design matrix, regardless of whether the comparison is between cell-types within an individual or across individuals, and regardless of whether the condition of interest is continuous or discrete.
 
